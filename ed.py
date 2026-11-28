@@ -1,1 +1,1 @@
-print("Hello World!") //файл
+print("Hello!") //файл
